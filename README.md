@@ -9,7 +9,7 @@
 
   <p>
     <a href="https://github.com/nober47747474/SCHALE-Blue-Archive-Offline-Launcher/releases/latest">
-      <img src="https://img.shields.io/badge/СКАЧАТЬ-SCHALE%201.1.0-258fe8?style=for-the-badge" alt="Скачать SCHALE">
+      <img src="https://img.shields.io/badge/СКАЧАТЬ-SCHALE%201.2.0--rc.3-258fe8?style=for-the-badge" alt="Скачать SCHALE">
     </a>
     <a href="#установка">
       <img src="https://img.shields.io/badge/ИНСТРУКЦИЯ-Установка-58a6ff?style=for-the-badge" alt="Инструкция по установке">
@@ -51,10 +51,17 @@
 | **Подписки** | Просмотр сроков, продление и отмена прямо в лаунчере |
 | **Регион запуска** | Steam, Google Play, App Store, One Store и Galaxy Store |
 | **Наборы** | Recruitment Tickets, повторы персонажей, Recruitment Mileage и Recruit Stack |
+| **Анимированные обои** | Полученные Memory Lobby, выбор основного фона и переключение вариантов в игре |
+| **Клубный чат** | Локальные добрые сообщения от явно обозначенного NPC «Арона · NPC» |
+| **Обновления** | Автоматическая проверка GitHub-релизов и модальное уведомление без автоматической установки |
 | **Игровой процесс** | Локальная кампания, сохранение прогресса и журналы диагностики |
 | **Русский язык** | Частичный перевод интерфейса и сюжета, перевод всех осмысленных диалогов MomoTalk |
 
 Проект продолжает развиваться. Полная совместимость всех режимов и перевод всего остального игрового текста пока не гарантируются.
+
+<div align="center">
+  <img src="docs/assets/memory-lobbies.png" alt="Выбор анимированных обоев Blue Archive в SCHALE" width="900">
+</div>
 
 ## Русская локализация
 
@@ -112,8 +119,8 @@
 | Параметр | Значение |
 |---|---|
 | Файл | `SCHALE-Setup.exe` |
-| Размер | **1 019 029 590 байт** |
-| SHA-256 | `0fccf2c7462c640251d8484e135d03f7379a0eeabb483b5f06ac0d5764f99318` |
+| Размер | **1 098 789 228 байт** |
+| SHA-256 | `7f75de9167fedbe6a4df61e7445068722dea24c9682c982b1d426d82dd8e42d7` |
 
 Проверка хэша в PowerShell:
 
