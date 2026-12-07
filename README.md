@@ -9,7 +9,7 @@
 
   <p>
     <a href="https://github.com/nober47747474/SCHALE-Blue-Archive-Offline-Launcher/releases/latest">
-      <img src="https://img.shields.io/badge/СКАЧАТЬ-SCHALE%201.2.0--rc.3-258fe8?style=for-the-badge" alt="Скачать SCHALE">
+      <img src="https://img.shields.io/badge/СКАЧАТЬ-SCHALE%201.2.0--rc.4-258fe8?style=for-the-badge" alt="Скачать SCHALE">
     </a>
     <a href="#установка">
       <img src="https://img.shields.io/badge/ИНСТРУКЦИЯ-Установка-58a6ff?style=for-the-badge" alt="Инструкция по установке">
@@ -119,8 +119,8 @@
 | Параметр | Значение |
 |---|---|
 | Файл | `SCHALE-Setup.exe` |
-| Размер | **1 098 789 228 байт** |
-| SHA-256 | `7f75de9167fedbe6a4df61e7445068722dea24c9682c982b1d426d82dd8e42d7` |
+| Размер | **1 098 769 310 байт** |
+| SHA-256 | `a42c62cc07871fba5d3c92d1964e32faeca8ff7dbc311814b2f491604740718d` |
 
 Проверка хэша в PowerShell:
 
