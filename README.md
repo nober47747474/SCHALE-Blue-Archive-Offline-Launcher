@@ -9,7 +9,7 @@
 
   <p>
     <a href="https://github.com/nober47747474/SCHALE-Blue-Archive-Offline-Launcher/releases/latest">
-      <img src="https://img.shields.io/badge/СКАЧАТЬ-SCHALE%201.2.0--rc.5-258fe8?style=for-the-badge" alt="Скачать SCHALE">
+      <img src="https://img.shields.io/badge/СКАЧАТЬ-SCHALE%201.2.0--rc.5fix-258fe8?style=for-the-badge" alt="Скачать SCHALE">
     </a>
     <a href="#установка">
       <img src="https://img.shields.io/badge/ИНСТРУКЦИЯ-Установка-58a6ff?style=for-the-badge" alt="Инструкция по установке">
@@ -74,6 +74,18 @@
   <img src="docs/assets/momotalk-ru.png" alt="Русская локализация MomoTalk" width="900">
 </div>
 
+## Исправление rc.5fix
+
+- Исправлена версия сервера до **1.96.485453**, которую использует текущий Steam-клиент.
+- Исправлена выдача новых персонажей **Кокоро и Котонэ** после перезапуска.
+- Добавлены регрессионные тесты версии, полноты данных и выдачи новых учениц: **42/42 PASS**; launcher tests — **8/8 PASS**.
+- Проверка обновлений поддерживает суффикс версии `fix`.
+
+**Исправление подтверждено в реальном клиенте: обе ученицы открываются и отображаются корректно.**
+
+![Кокоро в обновлённом клиенте](docs/assets/kokoro-rc5fix.png)
+![Котонэ в обновлённом клиенте](docs/assets/kotone-rc5fix.png)
+
 ## Установка
 
 ### 1. Подготовьте игру
@@ -120,8 +132,8 @@
 | Параметр | Значение |
 |---|---|
 | Файл | `SCHALE-Setup.exe` |
-| Размер | **1 107 948 914 байт** |
-| SHA-256 | `8b935ced8315fd50d734c826ef80baf70ff1e935ea792d01dfa43ab95c880815` |
+| Размер | **1 107 951 558 байт** |
+| SHA-256 | `ded7a41d4cd260c071ea0ea91b5e4e9008fa1bf23ce5816e82ac0df8c8947ccd` |
 
 Проверка хэша в PowerShell:
 
