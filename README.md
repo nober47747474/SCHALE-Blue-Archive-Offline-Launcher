@@ -147,11 +147,7 @@ JP-режим уже включён в SCHALE и работает с отдел�
 
 ### 2. Скачайте установщик
 
-Установщик весит больше 2 ГБ, поэтому из-за ограничения GitHub на размер одного файла в [последнем релизе](https://github.com/nober47747474/SCHALE-Blue-Archive-Offline-Launcher/releases/latest) он приложен **двумя частями**:
-
-1. Скачайте в одну папку три файла: **`SCHALE-Setup.exe.001`**, **`SCHALE-Setup.exe.002`** и **`join.cmd`**.
-2. Запустите **`join.cmd`** — он склеит части в `SCHALE-Setup.exe` и выведет SHA-256 для проверки (можно также склеить вручную в PowerShell: `cmd /c copy /b SCHALE-Setup.exe.001+SCHALE-Setup.exe.002 SCHALE-Setup.exe`).
-3. Запустите полученный **`SCHALE-Setup.exe`**.
+Скачайте **`SCHALE-Setup.exe`** из [последнего релиза](https://github.com/nober47747474/SCHALE-Blue-Archive-Offline-Launcher/releases/latest) или воспользуйтесь [прямой ссылкой](https://github.com/nober47747474/SCHALE-Blue-Archive-Offline-Launcher/releases/latest/download/SCHALE-Setup.exe).
 
 > [!WARNING]
 > **У установщика нет цифровой подписи издателя.** Поэтому браузер и Microsoft Defender SmartScreen могут предупреждать о неизвестном издателе или потенциально опасном файле. Скачивайте файл только из этого репозитория и сверяйте SHA-256. **Не отключайте защиту Windows.** Если не доверяете файлу, не запускайте его.

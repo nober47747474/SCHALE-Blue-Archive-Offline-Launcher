@@ -116,20 +116,12 @@
 
 Установщик не имеет цифровой Authenticode-подписи. Браузер и Microsoft Defender SmartScreen могут показывать предупреждение. **Не отключайте защиту Windows.** Скачивайте файл только из этого репозитория и сверяйте SHA-256.
 
-### Скачивание установщика
-
-Установщик весит больше 2 ГБ, поэтому из-за ограничения GitHub на размер одного файла в релизе он приложен **двумя частями** и скриптом склейки:
-
-1. Скачайте в одну папку **`SCHALE-Setup.exe.001`**, **`SCHALE-Setup.exe.002`** и **`join.cmd`**.
-2. Запустите **`join.cmd`** — он склеит части в `SCHALE-Setup.exe` и выведет SHA-256 (вручную: `cmd /c copy /b SCHALE-Setup.exe.001+SCHALE-Setup.exe.002 SCHALE-Setup.exe`).
-3. Запустите полученный **`SCHALE-Setup.exe`**.
-
 ### Проверка файла
 
 - Файл: `SCHALE-Setup.exe`
 - Версия: **1.2.0-rc.6 · JP Alpha**
-- Размер: **2 751 579 246 байт**
-- SHA-256: `ca53e14baf922f9ab26c1e40656aab1ad0b73fc013d98c1475e56a426de859af`
+- Размер: **1 637 190 387 байт**
+- SHA-256: `aefb7fd26c1a3811e17b6ca048cf35ec923162c2997f10faa561e85d011c6865`
 
 ```powershell
 Get-FileHash .\SCHALE-Setup.exe -Algorithm SHA256
